@@ -1,0 +1,30 @@
+[project]
+name = "meimeiAI"
+version = "0.1.0"
+description = "Rename screenshots with AI-generated semantic tags"
+readme = "README.md"
+authors = [
+    { name = "Jose Cerrejon", email = "ulysess@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "openai>=2.50.0",
+    "pillow>=12.3.0",
+    "python-dotenv>=1.2.2",
+    "python-slugify>=8.0.4",
+    "typer>=0.27.0",
+]
+
+[project.scripts]
+meimeiai = "meimeiai:main"
+
+[build-system]
+requires = ["uv_build>=0.11.32,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.21.0",
+    "pytest>=9.1.1",
+    "ruff>=0.16.0",
+]
